@@ -43,12 +43,13 @@ is connected to one end of the lamp holder.
 <img width="617" height="308" alt="image" src="https://github.com/user-attachments/assets/0b97ad94-f361-41a6-98fc-54e03973b5a3" />
 
 
-
-<img width="617" height="308" alt="image" src="https://github.com/user-attachments/assets/cb78f403-981f-4287-ae31-999310d871dc" />
-
 ### Tabulation 2
-<img width="632" height="192" alt="image" src="https://github.com/user-attachments/assets/8e944ce6-90c1-4308-b06d-23fe8f9dfb36" />
 
-Result: 
+<img width="441" height="179" alt="image" src="https://github.com/user-attachments/assets/d0643613-0e33-4d60-9141-5be5c3d85521" />
+
+
+## Result: 
+
+The experiment was performed sucessfully.
 
 
