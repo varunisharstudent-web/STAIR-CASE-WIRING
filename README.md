@@ -1,10 +1,10 @@
 # STAIR-CASE-WIRING
 
-AIM
+## AIM
 To control the status of the given lamp by using two – way switches.
 
 
-APPARATUS REQUIRED:
+## APPARATUS REQUIRED:
 S.No Name of the apparatus Range / Type Quantity
 1 Incandescent Lamp 60W 1 No.
 2 Lamp Holder Pendent Type 1 No.
@@ -14,7 +14,7 @@ S.No Name of the apparatus Range / Type Quantity
 6 Wooden Board - 1 No.
 7 Round block - 1 No
 
-PROCEDURE
+## PROCEDURE
 
 • Place the accessories on the wiring board as per the circuit diagram.
 • Place the P.V.C pipe and insert two wires into the P.V.C pipe.
@@ -29,18 +29,24 @@ is connected to one end of the lamp holder.
 • Screw the accessories on the board and switch on the supply.
 • Circuit is tested for all possible combination of switch positions
 
-Circuit Diagram:
-Direct Connection:
-<img width="619" height="314" alt="image" src="https://github.com/user-attachments/assets/adcbab25-2530-4251-99b8-3fd0829f298d" />
+## Circuit Diagram:
+### Direct Connection:
+<img width="619" height="314" alt="image" src="https://github.com/user-attachments/assets/86a7a04c-d767-46ff-a7ff-1305a4729d1a" />
 
-Tabulation:
-<img width="659" height="205" alt="image" src="https://github.com/user-attachments/assets/b9a577d8-4f3f-45a7-b9dc-0056a2fe904c" />
+### Tabulation 1:
 
-Circuit Diagram:
-Cross Connection:
+<img width="473" height="211" alt="image" src="https://github.com/user-attachments/assets/52b1bf09-605b-4331-ac10-5e1cb2439233" />
+
+
+## Circuit Diagram : Cross Connection:
+
+<img width="617" height="308" alt="image" src="https://github.com/user-attachments/assets/0b97ad94-f361-41a6-98fc-54e03973b5a3" />
+
+
+
 <img width="617" height="308" alt="image" src="https://github.com/user-attachments/assets/cb78f403-981f-4287-ae31-999310d871dc" />
 
-Tabulation 2
+### Tabulation 2
 <img width="632" height="192" alt="image" src="https://github.com/user-attachments/assets/8e944ce6-90c1-4308-b06d-23fe8f9dfb36" />
 
 Result: 
